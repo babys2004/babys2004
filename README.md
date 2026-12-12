@@ -17,7 +17,23 @@
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="stack.svg" width="100%" alt="JavaScript, TypeScript, Vue.js, Nuxt, Pinia, Tailwind CSS, shadcn-vue, Reka UI, Playwright, Docker, Node.js, Express, PostgreSQL, Socket.IO, Git" />
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="skill-javascript.svg" width="18%" alt="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org"><img src="skill-typescript.svg" width="18%" alt="TypeScript" /></a>
+  <a href="https://vuejs.org"><img src="skill-vue.svg" width="18%" alt="Vue.js" /></a>
+  <a href="https://nuxt.com"><img src="skill-nuxt.svg" width="18%" alt="Nuxt" /></a>
+  <a href="https://pinia.vuejs.org"><img src="skill-pinia.svg" width="18%" alt="Pinia" /></a>
+  <br />
+  <a href="https://tailwindcss.com"><img src="skill-tailwind.svg" width="18%" alt="Tailwind CSS" /></a>
+  <a href="https://www.shadcn-vue.com"><img src="skill-shadcn-vue.svg" width="18%" alt="shadcn-vue" /></a>
+  <a href="https://reka-ui.com"><img src="skill-reka-ui.svg" width="18%" alt="Reka UI" /></a>
+  <a href="https://playwright.dev"><img src="skill-playwright.svg" width="18%" alt="Playwright" /></a>
+  <a href="https://www.docker.com"><img src="skill-docker.svg" width="18%" alt="Docker" /></a>
+  <br />
+  <a href="https://nodejs.org"><img src="skill-nodejs.svg" width="18%" alt="Node.js" /></a>
+  <a href="https://expressjs.com"><img src="skill-express.svg" width="18%" alt="Express" /></a>
+  <a href="https://www.postgresql.org"><img src="skill-postgresql.svg" width="18%" alt="PostgreSQL" /></a>
+  <a href="https://socket.io"><img src="skill-socketio.svg" width="18%" alt="Socket.IO" /></a>
+  <a href="https://git-scm.com"><img src="skill-git.svg" width="18%" alt="Git" /></a>
 </p>
 
 ## 🚀 Featured projects

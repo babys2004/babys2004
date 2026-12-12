@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="46" viewBox="0 0 184 46" role="img" aria-label="shadcn-vue">
+<style>
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .7s cubic-bezier(.34,1.56,.64,1) 0.57s both}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.85)}to{opacity:1;transform:none}}
+.glint{animation:glint 7s ease-in-out 2.62s infinite both}
+@keyframes glint{0%{transform:translateX(-120px)}30%,100%{transform:translateX(204px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+  <clipPath id="p"><rect x="1" y="1" width="182" height="44" rx="12"/></clipPath>
+  <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<g class="pop">
+  <rect x="1.5" y="1.5" width="181" height="43" rx="12" fill="#11162a" stroke="#a1a1aa" stroke-opacity=".45"/>
+  <svg x="11" y="10" width="26" height="26" viewBox="0 0 24 24" ><g fill="#e6edf3"><path d="M22.219 11.784 11.784 22.219c-.407.407-.407 1.068 0 1.476.407.407 1.068.407 1.476 0L23.695 13.26c.407-.408.407-1.069 0-1.476-.408-.407-1.069-.407-1.476 0ZM20.132.305.305 20.132c-.407.407-.407 1.068 0 1.476.408.407 1.069.407 1.476 0L21.608 1.781c.407-.407.407-1.068 0-1.476-.408-.407-1.069-.407-1.476 0Z"/></g></svg>
+  <text x="47" y="28" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf3">shadcn-vue</text>
+  <g clip-path="url(#p)"><rect class="glint" x="0" y="0" width="90" height="46" fill="url(#g)" transform="translate(-120 0)"/></g>
+</g>
+</svg>
