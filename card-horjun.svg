@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" role="img" aria-label="Horjun Clone: A Vue 3 recreation of the Horjun TV streaming site: movies, music, library and sign-up pages.">
+<style>
+.in{animation:in .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.dot{animation:hop 1.2s ease-in-out infinite}
+@keyframes hop{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-4px)}}
+.bob{animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.spark{transform-box:fill-box;transform-origin:center;animation:spark 2.4s ease-in-out infinite}
+@keyframes spark{0%,100%{opacity:0;transform:scale(.4) rotate(0)}50%{opacity:1;transform:scale(1) rotate(90deg)}}
+.chk{stroke-dasharray:1;animation:chk 3s ease infinite}
+.c1{animation-delay:.35s}.c2{animation-delay:.7s}
+@keyframes chk{0%{stroke-dashoffset:1}25%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+.arrow{animation:nudge 2.8s ease-in-out infinite}
+@keyframes nudge{0%,70%,100%{transform:translate(0,0)}80%{transform:translate(3px,-3px)}}
+.glow{animation:pulse 5s ease-in-out infinite}
+.live{transform-box:fill-box;transform-origin:center;animation:live 1.6s ease-in-out infinite}
+@keyframes live{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
+.bar{transform-box:fill-box;transform-origin:50% 100%;animation:eq 1.1s ease-in-out infinite}
+@keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+.scan{animation:scan 4s ease-in-out infinite}
+@keyframes scan{0%,100%{transform:translate(0,0)}25%{transform:translate(-6px,-3px)}50%{transform:translate(-10px,2px)}75%{transform:translate(-3px,4px)}}
+@keyframes pulse{0%,100%{opacity:.18}50%{opacity:.32}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+  <linearGradient id="b" gradientUnits="userSpaceOnUse" x1="0" y1="100.0" x2="420" y2="100.0">
+    <stop offset="0" stop-color="#a78bfa"/><stop offset=".45" stop-color="#a78bfa" stop-opacity=".05"/><stop offset=".55" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".9"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" from="0 210.0 100.0" to="360 210.0 100.0" dur="7s" repeatCount="indefinite"/>
+  </linearGradient>
+  <clipPath id="f"><rect width="420" height="200" rx="18"/></clipPath>
+  <filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+</defs>
+<g clip-path="url(#f)">
+  <rect width="420" height="200" fill="#0f1426"/>
+  <circle class="glow" cx="390" cy="10" r="80" fill="#a78bfa" filter="url(#bl)"/>
+</g>
+<rect x="1" y="1" width="418" height="198" rx="17" fill="none" stroke="url(#b)" stroke-width="1.6"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+  <g class="in">
+    <rect x="24" y="22" width="48" height="48" rx="12" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".4"/>
+    <g transform="translate(24 22)"><rect class="bar" x="11.2" y="13" width="3.6" height="23" rx="1.8" fill="#a78bfa" style="animation-delay:0s"/><rect class="bar" x="17.4" y="13" width="3.6" height="23" rx="1.8" fill="#a78bfa" style="animation-delay:-0.35s"/><rect class="bar" x="23.6" y="13" width="3.6" height="23" rx="1.8" fill="#a78bfa" style="animation-delay:-0.7s"/><rect class="bar" x="29.8" y="13" width="3.6" height="23" rx="1.8" fill="#a78bfa" style="animation-delay:-0.2s"/><rect class="bar" x="36" y="13" width="3.6" height="23" rx="1.8" fill="#a78bfa" style="animation-delay:-0.55s"/></g>
+    <text x="88" y="45" font-size="21" font-weight="700" fill="#e6edf3">Horjun Clone</text>
+    <text x="88" y="66" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#9aa4b2">horjun_clone</text>
+    <g class="arrow"><path d="M382 46l12-12M384 34h10v10" fill="none" stroke="#9aa4b2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g class="in" style="animation-delay:.2s"><text x="24" y="108" font-size="14" fill="#aab3c0">A Vue 3 recreation of the Horjun TV streaming</text><text x="24" y="129" font-size="14" fill="#aab3c0">site: movies, music, library and sign-up pages.</text></g>
+  <g class="in" style="animation-delay:.4s"><rect x="24" y="152" width="59" height="26" rx="13" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".35"/><text x="53.5" y="169.5" text-anchor="middle" font-size="12" font-weight="600" fill="#a78bfa">Vue 3</text><rect x="91.0" y="152" width="81" height="26" rx="13" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".35"/><text x="131.6" y="169.5" text-anchor="middle" font-size="12" font-weight="600" fill="#a78bfa">Tailwind</text><rect x="180.2" y="152" width="89" height="26" rx="13" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".35"/><text x="224.5" y="169.5" text-anchor="middle" font-size="12" font-weight="600" fill="#a78bfa">Heroicons</text></g>
+</g>
+</svg>
