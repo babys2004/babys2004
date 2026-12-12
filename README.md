@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hi there, I'm babys2004 — full-stack developer working with Vue, Nuxt, Node.js and PostgreSQL" />
+  <img src="header.svg" width="100%" alt="Hi there, I'm babys2004 — full-stack developer working with Vue, Nuxt, Node.js and PostgreSQL" />
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg" width="100%" alt="Full-stack JavaScript & TypeScript developer · Vue 3 · Nuxt · Node.js · Express · PostgreSQL" />
+  <img src="typing.svg" width="100%" alt="Full-stack JavaScript & TypeScript developer · Vue 3 · Nuxt · Node.js · Express · PostgreSQL" />
 </p>
 
 ## 👨‍💻 About me
@@ -16,18 +16,18 @@
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="JavaScript, TypeScript, Vue.js, Nuxt, Node.js, Express, PostgreSQL, Socket.IO, Tailwind, Pinia, Playwright, Git" />
+  <img src="stack.svg" width="100%" alt="JavaScript, TypeScript, Vue.js, Nuxt, Node.js, Express, PostgreSQL, Socket.IO, Tailwind, Pinia, Playwright, Git" />
 </p>
 
 ## 🚀 Featured projects
 
 <p align="center">
-  <a href="https://github.com/babys2004/chat_front"><img src="assets/card-chat.svg" width="49%" alt="Real-time Chat — Vue 3, TypeScript, Socket.IO, PostgreSQL" /></a>
-  <a href="https://github.com/babys2004/e_commerce-frontend"><img src="assets/card-shop.svg" width="49%" alt="E-commerce Store — Nuxt, Pinia, Tailwind, Express" /></a>
+  <a href="https://github.com/babys2004/chat_front"><img src="card-chat.svg" width="49%" alt="Real-time Chat — Vue 3, TypeScript, Socket.IO, PostgreSQL" /></a>
+  <a href="https://github.com/babys2004/e_commerce-frontend"><img src="card-shop.svg" width="49%" alt="E-commerce Store — Nuxt, Pinia, Tailwind, Express" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/babys2004/travel-tracker-front"><img src="assets/card-travel.svg" width="49%" alt="Travel Tracker — Vue 3, Express, PostgreSQL" /></a>
-  <a href="https://github.com/babys2004/vendor_test"><img src="assets/card-tests.svg" width="49%" alt="Vendor Portal E2E — Playwright, TypeScript, PostgreSQL" /></a>
+  <a href="https://github.com/babys2004/travel-tracker-front"><img src="card-travel.svg" width="49%" alt="Travel Tracker — Vue 3, Express, PostgreSQL" /></a>
+  <a href="https://github.com/babys2004/vendor_test"><img src="card-tests.svg" width="49%" alt="Vendor Portal E2E — Playwright, TypeScript, PostgreSQL" /></a>
 </p>
 
 ## 🐍 My contributions, eaten by a snake
@@ -41,5 +41,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Thanks for visiting!" />
+  <img src="footer.svg" width="100%" alt="Thanks for visiting!" />
 </p>
